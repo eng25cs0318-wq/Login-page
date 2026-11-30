@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>M S Shrishanth – YouTube Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <h1 class="name">M S Shrishanth</h1>
+
+    <section class="hero" id="hero" aria-roledescription="carousel" aria-label="Featured videos">
+      <div class="hero-text">
+        <h2 id="hero-title" aria-live="polite"></h2>
+        <p id="hero-line"></p>
+        <a id="hero-link" class="watch" target="_blank" rel="noopener">Watch now</a>
+      </div>
+
+      <div class="frame" aria-hidden="true">
+        <div class="frame-bar"><i></i><i></i><i></i></div>
+        <div class="frame-screen"><span class="play"></span></div>
+      </div>
+
+      <div class="controls">
+        <div class="dots" id="dots" role="tablist"></div>
+        <div class="arrows">
+          <button id="prev" aria-label="Previous video">&#8592;</button>
+          <button id="next" aria-label="Next video">&#8594;</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid" id="grid" aria-label="All videos"></section>
+
+    <footer>&copy; 2026 M S Shrishanth</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
