@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Forms</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        
+        form {
+            margin-bottom: 20px;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 5px;
+        }
+        
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        select {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 10px;
+        }
+        
+        input[type="submit"] {
+            background-color: #800080;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Login Form</h1>
+    <form action="index.html" method="post">
+        <fieldset>
+            <legend>Login Information</legend>
+            <label for="username1">Username:</label>
+            <input type="text" id="username1" name="username"><br><br>
+            <label for="password1">Password:</label>
+            <input type="password" id="password1" name="password"><br><br>
+        </fieldset>
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label for="name1">Name:</label>
+            <input type="text" id="name1" name="name"><br><br>
+            <label for="email1">Email:</label>
+            <input type="email" id="email1" name="email"><br><br>
+        </fieldset>
+        <fieldset>
+            <legend>Ice Creams</legend>
+            <label for="icecream">Choose your favorite ice cream:</label>
+            <select id="icecream" name="icecream">
+                <option value="vanilla">Vanilla</option>
+                <option value="chocolate">Chocolate</option>
+                <option value="butterpecan">Butter Pecan</option>
+            </select><br><br>
+        </fieldset>
+        <input type="submit" value="Submit">
+    </form>
+
+    <h1>Autocomplete Form</h1>
+    <form autocomplete="on" action="index.html" method="post">
+        <label for="username2">Username:</label>
+        <input type="text" id="username2" name="username"><br><br>
+        <label for="email2">Email:</label>
+        <input type="email" id="email2" name="email"><br><br>
+        <input type="submit" value="Submit">
+    </form>
+
+    <h1>Everything Else</h1>
+    <form action="">
+        <input type="checkbox" id="subscribe" name="subscribe" value="yes">
+        <label for="subscribe">Subscribe to newsletter</label><br><br>
+
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label><br><br>
+
+        <label for="country">Country:</label>
+        <select id="country" name="country">
+            <option value="india">India</option>
+            <option value="usa">USA</option>
+            <option value="uk">UK</option>
+        </select><br><br>
+
+        <label for="password3">Password:</label>
+        <input type="password" id="password3" name="password"><br><br>
+
+        <a href="forget.html">Forgot Password?</a><br><br>
+
+        <input type="submit" value="Submit">
+
+        <h2>Rest of the elements</h2>
+        <label for="text">Text:</label>
+        <input type="text" id="text" name="text"><br><br>
+        <label for="number">Number:</label>
+        <input type="number" id="number" name="number"><br><br>
+        <label for="date">Date:</label>
+        <input type="date" id="date" name="date"><br><br>
+        <label for="file">File:</label>
+        <input type="file" id="file" name="file"><br><br>
+        <input type="reset" value="Reset"><br><br>
+        <input type="button" value="Click Me" onclick="alert('Button clicked!')"><br><br>
+        <label for="color">Color:</label>
+        <input type="color" id="color" name="color"><br><br>
+        <label for="range">Range:</label>
+        <input type="range" id="range" name="range" min="0" max="100"><br><br>
+        <label for="search">Search:</label>
+        <input type="search" id="search" name="search"><br><br>
+        <label for="tel">Tel:</label>
+        <input type="tel" id="tel" name="tel"><br><br>
+        <label for="url">URL:</label>
+        <input type="url" id="url" name="url"><br><br>
+        <input type="hidden" id="hidden" name="hidden" value="hiddenValue">
+        <input type="submit" value="Submit">
+    </form>
+
+</body>
+
+</html>
